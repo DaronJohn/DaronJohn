@@ -1,17 +1,17 @@
 ![Merry Christmas! A pixel-art cabin and a decorated spruce in the snow.](./assets/december-terminal.png)
 
-# DARON SERGIUS JOHN
+# DARON SERGIUS JOHN <img src="./assets/holly.png" width="39" alt="">
 
 ```console
 $ whoami
-Student building BIO for Myself!!.
+Student building {{WHAT_YOU_BUILD}} for {{WHO_YOU_BUILD_FOR}}.
 
 $ cat ~/now.txt
-Working on   This screen
-Next commit  soon...
+Working on   {{CURRENT_PROJECT}}
+Next commit  {{NEXT_MILESTONE}}
 ```
 
-## Selected projects
+## Selected projects <img align="right" src="./assets/cocoa.png" width="27" alt="">
 
 ### [{{PROJECT_ONE_NAME}}][project-one-source]
 
@@ -29,11 +29,13 @@ Next commit  soon...
 
 ![](./assets/string-lights.png)
 
-## Get in touch
+## <img src="./assets/mailbox.png" width="34" alt=""> Get in touch
 
 If you're working on {{TOPIC_YOU_LIKE_TALKING_ABOUT}}, I'd love to hear about it.
 
 [Email me][email] · [Portfolio][portfolio]
+
+<p align="right"><img src="./assets/cat.png" width="72" alt="A ginger cat asleep in a scarf."></p>
 
 [project-one-source]: {{PROJECT_ONE_REPOSITORY_URL}}
 [project-one-demo]: {{PROJECT_ONE_DEMO_URL}}
