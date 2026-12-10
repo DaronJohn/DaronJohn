@@ -7,8 +7,8 @@ $ whoami
 Student building practical software solutions for learners and developers.
 
 $ cat ~/now.txt
-Working on:   updating my portfolio website and expanding my development skills.
-Next commit:  pushing my updated portfolio website live.
+Working on:   updating my portfolio website and learning Rust.
+Next commit:  Rust projects and finished portfolio page.
 ```
 
 ## My Projects <img align="right" src="./assets/cocoa.png" width="27" alt="">
